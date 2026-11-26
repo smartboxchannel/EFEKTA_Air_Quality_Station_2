@@ -1,5 +1,7 @@
 # EFEKTA Air Quality Station 2/2C/2O
 
+http://efektalab.com/EFEKTA_Air_Quality_Station2/
+
 ![EFEKTA Air Quality Station 2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA_Air_Quality_Station_2/refs/heads/main/Images/0.png) 
 ![EFEKTA Air Quality Station 2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA_Air_Quality_Station_2/refs/heads/main/Images/1.jpg) 
 ![EFEKTA Air Quality Station 2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA_Air_Quality_Station_2/refs/heads/main/Images/2.jpg) 
